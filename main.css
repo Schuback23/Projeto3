@@ -1,0 +1,95 @@
+body{
+    font-family: Roboto, sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+}
+
+.navbar {
+    background-color:#000000;
+}
+
+#cabecalho .nav .nav-link.active {
+ background-color: #1db954;
+    color: #000000;
+}
+
+#cabecalho .nav .nav-link, 
+.navbar-brand, 
+.navbar-brand:hover,
+.nav-cardapio .nav-link .active:hover {
+    color: #1db954;
+}
+
+
+
+.navbar.toggler{
+    background-color: #ffeae6;
+}
+
+.section-title {
+    font-family: Pacifico, cursive;
+    color: #1db954;
+}
+
+#sobre-a-loja, #cardapio {
+    background-color: #111111;
+}
+
+.text-colored {
+    color: #1db954;
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+    background-color: #1db954;
+    color: #000000;
+}
+
+.nav-cardapio .nav-link:hover {
+    color: #ffffff;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #1db954;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img{
+        height: 280px;
+    }
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.img-eventos {
+    height: 500px;
+    object-fit: cover;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+.tab-pane .col-md-3 {
+    display: flex;
+    flex-direction: column;
+}
+
+.tab-pane p {
+    flex-grow: 1;
+}
+
+.img-produto {
+    height: 220px;
+    object-fit: cover;
+}
